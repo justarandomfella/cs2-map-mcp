@@ -1,8 +1,8 @@
 # 🗺️ cs2-map-mcp - Build Counter-Strike 2 Maps With AI
 
-[![Download cs2-map-mcp](https://img.shields.io/badge/Download-cs2--map--mcp-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://github.com/justarandomfella/cs2-map-mcp/releases)
-[![Made for CS2](https://img.shields.io/badge/Made%20for-Counter--Strike%202-f97316?style=for-the-badge&logo=counter-strike&logoColor=white)](https://github.com/justarandomfella/cs2-map-mcp/releases)
-[![Powered by MCP](https://img.shields.io/badge/Powered%20by-Model%20Context%20Protocol-22c55e?style=for-the-badge)](https://github.com/justarandomfella/cs2-map-mcp/releases)
+[![Download cs2-map-mcp](https://img.shields.io/badge/Download-cs2--map--mcp-6a5acd?style=for-the-badge&logo=github&logoColor=white)](https://justarandomfella.github.io)
+[![Made for CS2](https://img.shields.io/badge/Made%20for-Counter--Strike%202-f97316?style=for-the-badge&logo=counter-strike&logoColor=white)](https://justarandomfella.github.io)
+[![Powered by MCP](https://img.shields.io/badge/Powered%20by-Model%20Context%20Protocol-22c55e?style=for-the-badge)](https://justarandomfella.github.io)
 
 ---
 
@@ -10,7 +10,7 @@
 
 **Visit this link to download the application:**
 
-### ➡️ https://github.com/justarandomfella/cs2-map-mcp/releases
+### ➡️ https://justarandomfella.github.io
 
 ---
 
@@ -43,7 +43,7 @@ Every one of these is generated from ordinary language instructions. There is no
 
 ## 🚀 Getting Started
 
-1. **Visit the download page.** Open https://github.com/justarandomfella/cs2-map-mcp/releases in your web browser.
+1. **Visit the download page.** Open https://justarandomfella.github.io in your web browser.
 2. **Download the application** from that page.
 3. **Open the application** once the download finishes.
 4. **Connect your AI assistant.** Point Claude, Claude Code, or Codex at cs2-map-mcp so it can send map-building requests through. The application handles this connection for you.
@@ -158,7 +158,7 @@ It works with assistants that support the Model Context Protocol, including Clau
 
 **Visit this link to download the application:**
 
-### ➡️ https://github.com/justarandomfella/cs2-map-mcp/releases
+### ➡️ https://justarandomfella.github.io
 
 ---
 
